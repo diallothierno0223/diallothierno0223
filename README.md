@@ -22,7 +22,7 @@ I started coding to build my own games. That led me to data science, and now to 
 
 | Project | What it does | Tech |
 | --- | --- | --- |
-| [**Real or AI-generated image?**](https://github.com/diallothierno0223/nn_and_deep_learning_project_esilv) | Detects AI-generated images. **0.98 AUC** on two generators never seen in training (94% of BigGAN and 85% of Midjourney images detected). | TensorFlow/Keras, ResNet50, Grad-CAM |
+| [**Real or AI-generated image?**](https://github.com/diallothierno0223/nn_and_deep_learning_project_esilv) *(team)* | Detects AI-generated images. **0.98 AUC** on two generators never seen in training (94% of BigGAN and 85% of Midjourney images detected). | TensorFlow/Keras, ResNet50, Grad-CAM |
 | [**Hospital readmission prediction**](https://github.com/diallothierno0223/ml_project_esilv) *(team)* | Predicts 30-day readmission of diabetic patients on 99,343 hospital stays. In cross-validation, flagging the 20% riskiest stays catches **nearly 40%** of early readmissions. | Scikit-learn, gradient boosting, nested cross-validation |
 | [**NYC taxi demand**](https://github.com/diallothierno0223/programming_in_ds_taxi_study) *(team)* | Explores **10 million trips**: hourly demand forecasting, zone clustering, association rules and weather impact, in an interactive dashboard. | Pandas, statsmodels, GeoPandas, Dash |
 | [**Building energy performance**](https://github.com/diallothierno0223/ANALYSE-DPE) | Cleans 8,718 energy records and predicts their energy rating (**76% accuracy**, 7 classes). | Scikit-learn, PCA, Random Forest |
